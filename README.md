@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Andy Yulian</h1>
-<h3 align="center">HRD–IT at a footwear manufacturing company in Indonesia 🇮🇩</h3>
+<h3 align="center">IT at a footwear manufacturing company in Indonesia 🇮🇩</h3>
 <p align="center">IT infrastructure & HR systems by day, AI automation tinkerer by night.</p>
 
 <p align="center">
