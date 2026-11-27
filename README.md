@@ -38,9 +38,9 @@
 ## 🚀 Things I've Built:
 
 - **HARTAKITA** — family finance web app (Google Apps Script + Sheets)
-- **HWI Mobile Web** — mobile-first HR/payroll web app (PWA)
+- **HRIS Mobile Web** — mobile-first HR/payroll web app (PWA)
 - **Malika** — my personal AI agent, running 24/7 on a VPS
-- **HR E-Learning & HR Transcribe System** — internal HR platforms at work
+- **CCtipi** — Scraping Public CCTV
 
 ## 📊 GitHub Stats:
 
